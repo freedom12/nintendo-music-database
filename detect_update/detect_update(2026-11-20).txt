@@ -1,0 +1,162 @@
+time: 2026-11-05 08:57:07, ID: 618bb8f6-22f4-4c1c-9883-23f42102164f, name: Introduction
+time: 2026-11-05 08:57:07, ID: fe16afbb-fe6e-47ee-991c-865f2d6dd914, name: Home
+time: 2026-11-05 08:57:07, ID: 4f30df8b-ac5f-4d51-8565-fabea000c965, name: Pikmin Garden
+time: 2026-11-05 08:57:07, ID: b450e2be-4072-4787-9175-d84364a323de, name: Flower Planting
+time: 2026-11-05 08:57:07, ID: e1dbb4b7-6639-429b-91e3-55319f7d5280, name: Planter Pack
+time: 2026-11-05 08:57:07, ID: 1c40d8a9-50e3-4e43-bcae-6241066ef6c4, name: Daily Lookback
+time: 2026-11-05 08:57:07, ID: 44298e00-70f4-460f-b4ea-606a7c391304, name: Daily Lookback — 10,000 Steps
+time: 2026-11-05 08:57:07, ID: 68d56f4c-2b87-45ab-ae44-2070db6c60cd, name: Shop
+time: 2026-11-05 08:57:07, ID: dd9465f8-54d6-4f63-b5ce-a7806f43b1bd, name: Mushroom Battle — Results
+time: 2026-11-05 08:57:07, ID: a1d21429-63f2-4ac9-ac6e-e9e25b317eec, name: Mushroom Battle — Start
+time: 2026-11-05 08:57:07, ID: 7f9388ca-9638-4bec-b429-c2f76d3348ae, name: Lifelog
+time: 2026-11-05 08:57:07, ID: 4ce542ee-7eb0-4a19-9870-9cc23875a099, name: Flower Planting Complete
+time: 2026-11-05 08:57:07, ID: 62c7d5e9-b726-4607-9642-c8fceaa3559c, name: Mushroom Battle — Complete
+time: 2026-11-05 08:57:07, ID: 706b69f5-ea8d-41af-829a-c78886e345b7, name: Big Flower — Bloom
+time: 2026-11-05 08:57:07, ID: 45b66410-8b8f-482b-86ac-7fd6ac0ad501, name: Expedition
+time: 2026-11-05 08:57:08, ID: c9348d14-3fa2-4a39-b720-4801f01fc4de, name: Weekly Challenge — Results
+time: 2026-11-05 08:57:08, ID: 650519ac-b396-4215-aa94-531d2ed08358, name: Event Challenge — Mission Clear
+time: 2026-11-05 08:57:08, ID: 7b402cae-55c8-477e-afd3-a3e1d2ae386c, name: Mushroom Battle — Complete (Total Strength)
+time: 2026-11-05 08:57:08, ID: 9c99e249-bad9-49f8-8206-ee374680585e, name: Event Challenge — Reward Roulette
+time: 2026-11-05 08:57:08, ID: fbf9d048-e21f-44f1-8c9b-a311b84a9834, name: Weekly Challenge — Join
+time: 2026-11-05 08:57:08, ID: c8483da7-d76f-41e3-bda6-ec589fd29aae, name: Event Mushroom Battle — Start
+time: 2026-11-05 08:57:08, ID: e71ba5ee-d47d-430e-ae64-7f1ee80badfa, name: Weekly Lookback
+time: 2026-11-05 08:57:08, ID: 0dfd758c-18aa-40e2-95e7-28863a22eead, name: Local Events Hub
+time: 2026-11-05 08:57:08, ID: c19ceaea-5e09-4b2f-85ad-1273dd3a9ba1, name: Event Mushroom Battle — Complete
+time: 2026-11-05 08:57:08, ID: 5b8e3c50-a9e6-490b-bb86-d2071cbb6284, name: Weekly Challenge — In Progress
+time: 2026-11-05 08:57:08, ID: 9486c604-a550-4974-8f76-6c7b4d120a0c, name: Party Walk — Waiting
+time: 2026-11-05 08:57:08, ID: 3928aeee-090e-4eaf-9338-865f8a171718, name: Mii Editor — Try-On Mode
+time: 2026-11-05 08:57:08, ID: 11a6349a-df93-444a-9d03-40ce74c2bc19, name: Party Walk — End Credits
+time: 2026-11-05 08:57:08, ID: 7a3b21eb-f09e-4e23-8f47-305a5794ef56, name: Event Challenge — Reward Roulette (Premium)
+time: 2026-11-05 08:57:08, ID: 44d366fd-e494-452e-80bb-1141bfa7ff06, name: Party Walk — Setup Complete
+time: 2026-11-05 08:57:08, ID: 5c65546f-5863-4d40-89ed-d88224057fa3, name: Event Challenge — Mission Clear (Premium)
+time: 2026-11-05 08:57:08, ID: 2ef85c5c-c2ff-41af-8f08-e6d56dd4786d, name: Party Walk — In Progress
+time: 2026-11-05 08:57:08, ID: 9fb489d2-70d1-49d3-890d-40a5ab2c6564, name: Party Walk — Host
+time: 2026-11-05 08:57:08, ID: a6d9300f-06ba-44fe-82fc-1a8175e33fdf, name: Badge
+time: 2026-11-05 08:57:08, ID: aa9a6950-0491-4870-aeee-2ccd7b8a49b0, name: Pikmin Bloom Journey — Mission Clear
+time: 2026-11-05 08:57:09, ID: a26480cc-316f-4d39-8d5a-8931ed4b4caf, name: 3rd Anniversary: Flower Planting
+time: 2026-11-05 08:57:09, ID: edba95da-805a-456a-8819-9f7ba6fd2021, name: 3rd Anniversary: Planter Pack
+time: 2026-11-05 08:57:09, ID: 43aa87e8-1dfb-4fd5-9076-d10b15d48425, name: 3rd Anniversary: Flower Planting Complete
+time: 2026-11-05 08:57:09, ID: 055aacbf-cc08-470f-ab5e-3c1eea38ca67, name: Halloween: Mushroom Battle — Start
+time: 2026-11-05 08:57:09, ID: c3231a4f-261d-4daa-9d10-ad86c91e2738, name: 3rd Anniversary: Pikmin Garden
+time: 2026-11-05 08:57:09, ID: 8197efeb-2696-4b73-b252-a7f5a16b6dd1, name: Halloween: Home
+time: 2026-11-05 08:57:09, ID: 5a476990-425a-4702-a116-3f52790e9a72, name: Halloween: Pikmin Garden
+time: 2026-11-05 08:57:09, ID: e17eefad-2ed1-482d-8647-7618be655668, name: 3rd Anniversary: Shop
+time: 2026-11-05 08:57:09, ID: 40a93133-4b0f-425f-ae85-69e3c9533a7b, name: 3rd Anniversary: Home
+time: 2026-11-05 08:57:09, ID: bba44060-0813-402f-82f5-6f89acc32ce8, name: Halloween: Mushroom Battle — Complete
+time: 2026-11-05 08:57:09, ID: cdb3df3d-3883-42a4-b9f5-fce07f561d67, name: 4th Anniversary: Flower Planting
+time: 2026-11-05 08:57:09, ID: 07fea1f8-e382-4307-a3f6-f9864abd4432, name: 3rd Anniversary: Daily Lookback
+time: 2026-11-05 08:57:09, ID: a5d2a6f1-9284-40ec-a772-6aaea74fdcfb, name: 3rd Anniversary: Lifelog
+time: 2026-11-05 08:57:09, ID: b4ddfd54-ec96-4b8e-bfb7-036e6d835ac2, name: 3rd Anniversary: Badge
+time: 2026-11-05 08:57:09, ID: da110cf5-255a-4b04-a350-e617a9e85263, name: 3rd Anniversary: Mushroom Battle — Start
+time: 2026-11-05 08:57:09, ID: 8cc1f1bb-5151-45ee-aa11-cfa8f941168a, name: 4th Anniversary: Pikmin Garden
+time: 2026-11-05 08:57:09, ID: 35bb509c-8469-4949-9fe2-ae812dd697e9, name: 4th Anniversary: Planter Pack
+time: 2026-11-05 08:57:09, ID: 9faa94e7-563b-4a8e-8afe-3b939c6fd4cb, name: 4th Anniversary: Home
+time: 2026-11-05 08:57:09, ID: 2effdfda-8fbd-465f-823a-3cff5b01a015, name: 4th Anniversary: Flower Planting Complete
+time: 2026-11-05 08:57:09, ID: 3ece5f0d-2614-41b8-be9a-327cc44fd278, name: 3rd Anniversary: Mushroom Battle — Complete
+time: 2026-11-05 08:57:10, ID: 60c9bc2c-e97b-40ea-83aa-77cd0e13adc2, name: 4th Anniversary: Lifelog
+time: 2026-11-05 08:57:10, ID: 7cbf61e5-9503-4574-a83f-423c8264d923, name: 4th Anniversary: Mushroom Battle — Results
+time: 2026-11-05 08:57:10, ID: 10a7add5-88fd-4d0d-b2a0-8343a70a1f05, name: 4th Anniversary: Mushroom Battle — Complete
+time: 2026-11-05 08:57:10, ID: 5626a852-9bec-41d0-8028-e0f6085d1c49, name: 4th Anniversary: Shop
+time: 2026-11-05 08:57:10, ID: 3adccbd6-6f8d-4bdc-82ec-ffaf828980ec, name: 4th Anniversary: Weekly Challenge — Join
+time: 2026-11-05 08:57:10, ID: 4c7f72ba-02b8-4d91-9af5-681e0b8d841a, name: 4th Anniversary: Weekly Challenge — In Progress
+time: 2026-11-05 08:57:10, ID: d53229f9-d87c-4554-a26d-9b43f9713366, name: 4th Anniversary: Expedition
+time: 2026-11-05 08:57:10, ID: 339ccc5c-cead-4591-881e-f4f95e3fdfb0, name: 4th Anniversary: Daily Lookback
+time: 2026-11-05 08:57:10, ID: 5c7a7acc-f703-48e8-97cc-c6192079b755, name: 4th Anniversary: Weekly Challenge — Results
+time: 2026-11-05 08:57:10, ID: 50eaef6a-45ab-4880-9861-91fdfa4024e4, name: 4th Anniversary: Mushroom Battle — Start
+time: 2026-11-05 08:57:10, ID: 04357126-2ec1-4f71-9a0f-471132a92d9c, name: 4th Anniversary: Event Challenge — Mission Clear
+time: 2026-11-05 08:57:10, ID: 66c191b8-8984-4c41-8387-68fffa2eb0e9, name: 4th Anniversary: Party Walk — Host
+time: 2026-11-05 08:57:10, ID: 937d4e62-1bdf-4011-be66-c2374ae1b8a2, name: 4th Anniversary: Event Challenge — Mission Clear (Premium)
+time: 2026-11-05 08:57:10, ID: 2b1bfc71-70cf-4385-a140-5857c06f6193, name: 4th Anniversary: Mii Editor — Try-On Mode
+time: 2026-11-05 08:57:10, ID: 9422685a-fa8e-4be0-99ee-42248b753b70, name: 4th Anniversary: Badge
+time: 2026-11-05 08:57:10, ID: 9da988b6-bac4-4896-83f9-ede3a13f0bf6, name: 4th Anniversary: Weekly Lookback
+time: 2026-11-05 08:57:10, ID: 0bed5f54-2461-4d68-a715-7a4cedb7373b, name: 4th Anniversary: Event Challenge — Reward Roulette
+time: 2026-11-05 08:57:10, ID: 052af203-c6ff-4d88-925d-3f646efec712, name: 4th Anniversary: Local Events Hub
+time: 2026-11-05 08:57:10, ID: d5a37ed6-0577-4749-8a1d-e370d3df162b, name: 4th Anniversary: Event Challenge — Reward Roulette (Premium)
+time: 2026-11-05 08:57:10, ID: 75de19e4-9439-4a2b-b2d0-fcaa8b42f339, name: 4th Anniversary: Party Walk — Waiting
+time: 2026-11-05 08:57:11, ID: 756bb0c7-8ed2-4ab7-a7f9-3bff4becbba0, name: 4th Anniversary: Party Walk — End Credits
+time: 2026-11-05 08:57:11, ID: bdd4fca0-6a62-416d-a419-6fba2898fcc1, name: 4th Anniversary: Party Walk — In Progress
+time: 2026-11-05 08:57:11, ID: b7787dff-7d13-4299-bec3-3665541fc0f3, name: Mode Select
+time: 2026-11-05 08:57:11, ID: 4a30b73a-f487-48bc-9dc1-16e4a41e7afb, name: Yoshi Falls
+time: 2026-11-05 08:57:11, ID: 99b4ce82-6065-4dd0-b1a7-750eb5bfd20c, name: Mario Kart DS Title Screen
+time: 2026-11-05 08:57:11, ID: 56f2620b-994d-48fc-b93c-851beb82b7b2, name: Figure-8 Circuit
+time: 2026-11-05 08:57:12, ID: 3f9f1729-c1bf-4f8e-aad7-3264f5f7fc06, name: Cheep Cheep Beach
+time: 2026-11-05 08:57:12, ID: 21e8ac59-4acb-4b3d-b177-d910be5bb0ca, name: Desert Hills
+time: 2026-11-05 08:57:12, ID: 992ab5f4-c083-4cd7-bbab-ef3e9cb56279, name: Shroom Ridge
+time: 2026-11-05 08:57:12, ID: c2cb9b63-1790-4710-af0b-4e8cbdc63c97, name: DK Pass
+time: 2026-11-05 08:57:12, ID: a42dd0ed-d130-4fd0-8cae-05ef285307d4, name: Tick-Tock Clock
+time: 2026-11-05 08:57:12, ID: 5861ab80-ed0d-43be-a9fc-4804aeca5163, name: Delfino Square
+time: 2026-11-05 08:57:12, ID: 94b15809-e826-4585-ba24-fc2bd56f53e4, name: Luigi's Mansion
+time: 2026-11-05 08:57:12, ID: bc3c385e-17c2-4be4-85b6-129a73339c78, name: Waluigi Pinball
+time: 2026-11-05 08:57:12, ID: 10ca4176-38d0-4936-9c50-6f402d888edf, name: Mario Circuit
+time: 2026-11-05 08:57:12, ID: 8233dc26-229c-4033-91e6-f6bc4ef79b6f, name: Airship Fortress
+time: 2026-11-05 08:57:12, ID: 70970b02-7333-44ce-a22e-80a91cd6d456, name: GBA Peach Circuit
+time: 2026-11-05 08:57:12, ID: e8445d17-610d-4774-a247-a1b0262fc73e, name: N64 Moo Moo Farm
+time: 2026-11-05 08:57:12, ID: f28c35f8-a431-4176-a106-5ce175e252c9, name: Wario Stadium
+time: 2026-11-05 08:57:12, ID: 91663a40-0967-46b3-8b16-78316ff328cf, name: SNES Mario Circuit 1
+time: 2026-11-05 08:57:12, ID: 7f578c38-6db0-4503-b991-a7efe651595a, name: Peach Gardens
+time: 2026-11-05 08:57:12, ID: 97917475-da3b-44f8-9864-6604d24c0dca, name: Rainbow Road
+time: 2026-11-05 08:57:12, ID: f5950c3b-1ce8-4c99-af6f-f347ff49bf54, name: N64 Frappe Snowland
+time: 2026-11-05 08:57:12, ID: c69aed18-714d-4ae8-8625-35daaf1fba9b, name: SNES Donut Plains 1
+time: 2026-11-05 08:57:12, ID: a1992e5f-fcac-48ed-b494-3fcdd62fb6b8, name: Bowser's Castle
+time: 2026-11-05 08:57:12, ID: 12fd2b29-e5d1-4f2e-bdea-37d2f1f5850a, name: GCN Luigi Circuit
+time: 2026-11-05 08:57:12, ID: d7358db9-9bee-40e4-8220-55aa6366093d, name: SNES Choco Island 2
+time: 2026-11-05 08:57:12, ID: bc3a5f57-eb34-4ce0-8f96-e4dc2139a646, name: GBA Luigi Circuit
+time: 2026-11-05 08:57:12, ID: 3ce212d7-6b18-461d-8b97-3f9d989a12d7, name: SNES Koopa Troopa Beach 2
+time: 2026-11-05 08:57:12, ID: 50203546-0412-4f0d-8a06-05d248370346, name: GCN Baby Park
+time: 2026-11-05 08:57:12, ID: 53630109-076e-4eb6-ac8c-cc6cb600627f, name: GCN Mushroom Bridge
+time: 2026-11-05 08:57:12, ID: e2d35715-b8d6-4d9f-82ac-c2d6e0ba8cc3, name: N64 Choco Mountain
+time: 2026-11-05 08:57:12, ID: aea08ad5-af71-4001-aa3d-270f1072916a, name: N64 Banshee Boardwalk
+time: 2026-11-05 08:57:12, ID: 904b8e2b-23ba-4e98-ac93-7e6672c44d20, name: GBA Sky Garden
+time: 2026-11-05 08:57:12, ID: 2a44dfc9-1bcc-405a-a051-a940c9e03922, name: GBA Bowser's Castle 2
+time: 2026-11-05 08:57:12, ID: 9ae00ed8-f106-44a9-bea0-07ab26ea3f43, name: GCN Yoshi Circuit
+time: 2026-11-05 08:57:13, ID: cf17537b-f403-4df1-aaa2-c6fa82784755, name: Options
+time: 2026-11-05 08:57:13, ID: bd5aa02f-79b4-4697-844c-fa8ffd79703a, name: Final Lap!
+time: 2026-11-05 08:57:13, ID: 620a906b-9e91-4b3f-9c79-9182ccffa179, name: Course Intro (Grand Prix A)
+time: 2026-11-05 08:57:13, ID: 225d4631-6856-4026-b1a0-05bb23893297, name: Nintendo WFC
+time: 2026-11-05 08:57:13, ID: d33def28-9b57-4a8d-87cf-cc5381fa50f6, name: Starting Grid (Grand Prix)
+time: 2026-11-05 08:57:13, ID: 415ebcd2-7bca-4ce8-9652-77f8ba7cad91, name: Course Intro (Grand Prix B)
+time: 2026-11-05 08:57:13, ID: 68bc877b-b681-421c-8b04-83d8b411a8c0, name: Multiplayer
+time: 2026-11-05 08:57:13, ID: 87c7b81f-9f35-44ce-b057-709755137c45, name: Super Star
+time: 2026-11-05 08:57:13, ID: 619744b7-659d-4e23-98bb-f0271b5cc3b0, name: Records
+time: 2026-11-05 08:57:13, ID: dbd5957f-b465-4eb8-a32d-997486c25de5, name: Course Intro (Grand Prix C)
+time: 2026-11-05 08:57:13, ID: 053eea1a-f005-4ec3-8486-c806396d873f, name: Finish! (Grand Prix 1st Place)
+time: 2026-11-05 08:57:13, ID: cd12950d-a0e7-498b-bcba-e89e77848adc, name: Finish! (Grand Prix 2nd–3rd Place)
+time: 2026-11-05 08:57:13, ID: 73266476-6176-4cd0-b000-49100f5142de, name: Trophy Theme B
+time: 2026-11-05 08:57:13, ID: ea178eda-f6db-46a7-840d-cbf2317b1796, name: Results (Grand Prix 1st–3rd Place)
+time: 2026-11-05 08:57:13, ID: 49b3b6c5-a313-4ce8-a19d-7136b334a7dc, name: Finish! (Time Attack)
+time: 2026-11-05 08:57:13, ID: 35848704-2c71-490e-84ca-fef87d359d09, name: Results (Grand Prix 4th–8th Place)
+time: 2026-11-05 08:57:13, ID: 0986a3ea-3ed9-4582-9e67-f9251e4096aa, name: Starting Grid (Time Attack / VS)
+time: 2026-11-05 08:57:13, ID: c7e194c5-e0d0-4425-a91a-1fd9e9f75e64, name: Finish! (Grand Prix 4th–8th Place)
+time: 2026-11-05 08:57:13, ID: b82b274e-accb-48a5-8e34-b59157c61398, name: Victory Lap
+time: 2026-11-05 08:57:13, ID: bc561ba9-f1a8-4267-8eae-256d481f48de, name: Trophy Theme A
+time: 2026-11-05 08:57:14, ID: c7b12744-d5d0-462b-a0f6-9f3698c151c6, name: Finish! (VS 1st Place / Battle Victory)
+time: 2026-11-05 08:57:14, ID: b9e05fe0-c40f-47ba-9067-d333d2e7cd3e, name: Finish! (VS 2nd–3rd Place)
+time: 2026-11-05 08:57:14, ID: 108ee210-4628-49c6-a44c-dd2c04ecf720, name: Final Results A
+time: 2026-11-05 08:57:14, ID: 0977fa64-f52c-4892-abfd-098bb289fd83, name: Results (Loss)
+time: 2026-11-05 08:57:14, ID: 8cf49292-8b1c-4a79-82d5-08f631edd283, name: Final Results C
+time: 2026-11-05 08:57:14, ID: 91d325f0-f89e-417d-8489-df885a7d9275, name: Results (Time Attack)
+time: 2026-11-05 08:57:14, ID: 21551582-13b8-425a-aa9f-7594f3a85e92, name: Results (Victory)
+time: 2026-11-05 08:57:14, ID: cb3f557d-2e41-4d68-b617-c43aa2c76f34, name: Finish! (Loss)
+time: 2026-11-05 08:57:14, ID: 70d388b2-5a7a-414a-8678-5a205ac4d97b, name: Finish! (Time Attack: New Record)
+time: 2026-11-05 08:57:14, ID: 3296b364-081c-4dbd-ac72-49d3ee516c8b, name: Final Results B
+time: 2026-11-05 08:57:14, ID: 9cd9cb4f-e684-46e3-9766-9118a183bcf9, name: Starting Grid (Battle / Missions)
+time: 2026-11-05 08:57:14, ID: 60cdad89-ba66-4289-b43e-b1cfdd44b3f0, name: Battle (Balloon Battle / Shine Runners)
+time: 2026-11-05 08:57:14, ID: 5606412b-7c74-41dd-a076-ae17cf8e5e25, name: Results (Missions)
+time: 2026-11-05 08:57:14, ID: 9605f27c-8a7d-45f4-9ff5-4c4e08359a40, name: Missions (Collect All Coins!)
+time: 2026-11-05 08:57:14, ID: f2b73f9c-2c20-4aa3-8cda-62ce0fb583b0, name: Level 7 Unlocked (Missions)
+time: 2026-11-05 08:57:14, ID: c9ee722f-55a1-4276-9b99-5d91b9fe7399, name: Course Intro (Missions: Boss Stage)
+time: 2026-11-05 08:57:14, ID: 37647815-2a60-4622-a3df-7ade48b3ee1d, name: Level Unlocked (Missions)
+time: 2026-11-05 08:57:14, ID: f52148c8-97dc-4686-876b-e82584d8227a, name: Missions (Beat Chain Chomp to the Finish!)
+time: 2026-11-05 08:57:14, ID: c32cbdd6-ddb4-4601-b6f2-af544af500bd, name: Finish! (Missions)
+time: 2026-11-05 08:57:14, ID: d3d898da-8431-421d-bf1b-6c5972b87ae3, name: Course Intro (Battle)
+time: 2026-11-05 08:57:15, ID: 893e9de3-df7b-4e45-a627-68e37b02d29d, name: Finish! (Missions: Boss Stage)
+time: 2026-11-05 08:57:15, ID: 3485b574-654a-4d64-b6eb-77a9b22eb377, name: Missions (Boss Stage)
+time: 2026-11-05 08:57:15, ID: 11f6326c-4b34-428e-a483-59f7ae78c6ee, name: Staff Credits (All Cups Conquered)
+time: 2026-11-05 08:57:15, ID: a0d98963-7914-4992-b013-d7655109fb1a, name: Staff Credits
+time: 2026-11-05 08:57:15, ID: d017cbc3-c95c-4cb0-9878-334433d35aee, name: Kakariko Village
+time: 2026-11-05 08:57:15, ID: 819f460f-d67e-4421-80d4-28b0c11e4db2, name: Zora Domain
+time: 2026-11-05 08:57:15, ID: e90ad708-b254-429f-bdaa-0edc87281b80, name: Kokiri Forest
+time: 2026-11-05 08:57:15, ID: ebd3a536-597f-4781-8bac-4295aaf758aa, name: Goron City
+time: 2026-11-05 08:57:15, ID: 0b828be9-6731-49e4-be85-87ec1a1b2778, name: Market
+time: 2026-11-05 08:57:15, ID: 4da1ed89-f6fe-431c-b554-d9fdbb9738f3, name: Hyrule Field Main Theme
+time: 2026-11-05 08:57:15, ID: b5b1e434-404b-4eaf-80e8-c1b7e51e9f8d, name: Gerudo Valley
