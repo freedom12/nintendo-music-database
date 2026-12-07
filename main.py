@@ -348,7 +348,7 @@ def gen_excel(lang: str):
         for play_list_sum_data in section_data['playlists']:
             playlist_id_list.append(play_list_sum_data['id'])
     for section_data in data['commonSections']:
-        if section_data['name'] != '听听看吧':
+        if section_data['name'] != '听听看吧' and section_data['name'] != '来听听年度精选吧' and section_data['name'] != '想一直聆听时':
             continue
         for play_list_sum_data in section_data['playlists']:
             playlist_id_list.append(play_list_sum_data['id'])
